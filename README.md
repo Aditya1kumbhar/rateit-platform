@@ -1,5 +1,7 @@
 # RateIT — Hyperlocal Verified Review Platform for Pune
 
+![RateIT demo](demo.gif)
+
 > **Honest reviews backed by physical presence verification, EXIF spatial cross-checks, and Bayesian ranking.**  
 > Built for students, young professionals, and locals navigating Pune hubs (FC Road, Kothrud, Viman Nagar, Hinjewadi).
 
